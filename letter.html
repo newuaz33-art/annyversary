@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>จดหมายถึงเธอ 💌</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="letter-page">
+
+        <h1>มีจดหมายถึงเธอ 💌</h1>
+
+        <p>จดหมายฉบับนี้ตั้งใจเขียนให้เธอคนเดียวเลยนะ</p>
+
+        <div class="envelope" onclick="openLetter()">
+    💌
+</div>
+
+<div class="real-letter" id="realLetter">
+
+    <h2>ถึงคนพิเศษของพั้น 💗</h2>
+
+    <p>
+        ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิตของพั้นนะ
+        <br>
+        พั้นดีใจมาก ๆ ที่ได้มีเธออยู่ข้าง ๆ
+    </p>
+
+    <p>
+        ทุกช่วงเวลาที่มีเธอ
+        <br>
+        กลายเป็นความทรงจำที่พั้นอยากเก็บเอาไว้เสมอ 🥺
+    </p>
+
+    <button onclick="nextPage()">
+    ยังมีอีกเรื่องที่อยากบอกเธอ 💗
+</button>
+
+</div>
+<script>
+    function openLetter() {
+
+        const letter = document.getElementById("realLetter");
+
+        letter.classList.add("show");
+    }
+    
+    function nextPage() {
+    window.location.href = "message.html";
+}
+</script>
+</body>
+
+</html>
